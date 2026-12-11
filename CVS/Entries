@@ -16,7 +16,6 @@
 /buffer.c/1.114/Sun Mar 22 11:03:44 2026//
 /chrdef.h/1.10/Sun Mar 22 11:03:44 2026//
 /cinfo.c/1.18/Sun Mar 22 11:03:44 2026//
-/cmode.c/1.23/Sun Mar 22 11:03:44 2026//
 /cscope.c/1.22/Sun Mar 22 11:03:44 2026//
 /dir.c/1.33/Sun Mar 22 11:03:44 2026//
 /display.c/1.52/Sun Mar 22 11:03:44 2026//
@@ -51,4 +50,5 @@
 /dired.c/1.108/Result of merge//
 /fileio.c/1.115/Result of merge//
 /word.c/1.24/Fri Nov 20 16:57:29 2026//
+/cmode.c/1.24/Fri Dec 11 07:09:01 2026//
 D
